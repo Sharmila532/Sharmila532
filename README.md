@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Sharmila 👋
 
-<!--
-**Sharmila532/Sharmila532** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst at TCS, working toward Data Engineering roles. I build ETL pipelines,
+Power BI dashboards and ML models, and I document my projects as I go.
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
+Azure Databricks · Azure Data Factory · PySpark · SQL · Python · Pandas · Power BI · DAX · Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📁 Featured Projects
+- **Retail Sales ETL + Power BI Dashboard**: end-to-end pipeline into a dashboard
+- **Customer Churn Prediction**: ML classification on customer data
+- **Loan Approval Prediction**: Logistic Regression, 90% accuracy, ROC-AUC 0.955
+- **Multi-Table Join Analysis**: PySpark and Pandas joins on a 9-table e-commerce dataset
+- **Advanced SQL Analytics on BigQuery**: complex queries on cloud data
+- **Airline Passenger Satisfaction**: EDA and statistical analysis
+
+## 📫 Connect
+[LinkedIn](https://www.linkedin.com/in/sharmila-kumaresan-b298961b7)
