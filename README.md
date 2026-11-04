@@ -4,7 +4,7 @@ Data Analyst at TCS, working toward Data Engineering roles. I build ETL pipeline
 Power BI dashboards and ML models, and I document my projects as I go.
 
 ## 🛠️ Tech Stack
-Azure Databricks · Azure Data Factory · PySpark · SQL · Python · Pandas · Power BI · DAX · Git
+Azure Databricks · Google Cloud · PySpark · SQL · Python · Pandas · Power BI · DAX · Git
 
 ## 📁 Featured Projects
 - **Retail Sales ETL + Power BI Dashboard**: end-to-end pipeline into a dashboard
