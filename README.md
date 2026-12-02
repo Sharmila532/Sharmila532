@@ -18,7 +18,7 @@
 </h1>
 
 <h3 align="center">
-  💗 Aspiring Data Engineer | Data Analyst | Python Developer | Tech Enthusiast
+  💗 Aspiring Data Engineer | Data Analyst | Python Developer | Machine Learning Enthusiast
 </h3>
 
 <!-- ✨ ANIMATED TYPING TEXT -->
